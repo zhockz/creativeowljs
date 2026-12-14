@@ -20,10 +20,13 @@ const jsonLd = {
       url: `${SITE.url}/`,
       logo: `${SITE.url}${SITE.logo}`,
       email: SITE.publicEmail,
+      telephone: `+${SITE.whatsapp}`,
+      sameAs: [SITE.facebook],
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "customer service",
         email: SITE.publicEmail,
+        telephone: `+${SITE.whatsapp}`,
         areaServed: "PH",
         availableLanguage: ["English", "Filipino"],
       },
@@ -37,6 +40,8 @@ const jsonLd = {
       image: `${SITE.url}${SITE.ogImage}`,
       logo: `${SITE.url}${SITE.logo}`,
       email: SITE.publicEmail,
+      telephone: `+${SITE.whatsapp}`,
+      sameAs: [SITE.facebook],
       areaServed: { "@type": "Country", name: "Philippines" },
       parentOrganization: { "@id": `${SITE.url}/#organization` },
       hasOfferCatalog: {

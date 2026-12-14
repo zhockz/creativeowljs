@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { OwlMark } from "./Logo";
-import { CameraSimple, Clock, Mail, Send } from "./Icons";
+import { ChatPhone, Clock, Mail, Send, Users } from "./Icons";
 import { SITE } from "@/lib/site";
 
 type Status = "idle" | "sending" | "sent";
@@ -91,8 +91,13 @@ export default function Contact() {
           <p className="lead">Tell us about your project and we&apos;ll get back to you shortly with ideas and a free quote.</p>
           <div className="info">
             <a href={`mailto:${SITE.publicEmail}`}><span className="ic"><Mail /></span>{SITE.publicEmail}</a>
+            <a href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener noreferrer">
+              <span className="ic"><ChatPhone /></span>WhatsApp: {SITE.whatsappDisplay}
+            </a>
+            <a href={SITE.facebook} target="_blank" rel="noopener noreferrer">
+              <span className="ic"><Users /></span>facebook.com/CreativeOwl
+            </a>
             <div><span className="ic"><Clock /></span>Quick, friendly replies</div>
-            <div><span className="ic"><CameraSimple /></span>Photography · Videography · Web</div>
           </div>
         </div>
 

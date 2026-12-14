@@ -12,6 +12,10 @@ export const SITE = {
   /** Where contact-form inquiries are delivered (override with the CONTACT_TO env var in Vercel) */
   formEmail: "zhockz@gmail.com",
   phonePlaceholder: "+63 9XX XXX XXXX",
+  facebook: "https://www.facebook.com/CreativeOwl",
+  /** WhatsApp number in international format, digits only (used for the wa.me link) */
+  whatsapp: "639398262489",
+  whatsappDisplay: "+63 939 826 2489",
   ogImage: "/assets/images/og-image.png",
   logo: "/assets/icons/icon-512.png",
 } as const;
