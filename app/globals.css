@@ -270,6 +270,8 @@ form .btn{grid-column:1/-1;justify-content:center;padding:17px}
 footer{border-top:1px solid var(--line);padding:50px 0 34px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 footer .wm{height:58px;width:auto}
+.foot-brand{display:flex;align-items:center;gap:14px}
+.foot-brand .mark{height:64px;width:auto;display:block}
 footer small{color:var(--mut)}
 .toTop{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.25s}
 .toTop:hover{background:var(--red);border-color:var(--red)}
