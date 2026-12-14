@@ -9,15 +9,9 @@ export const SITE = {
   tagline: "We capture. We create. We code.",
   /** Shown on the site and in Google's business details */
   publicEmail: "info@creative-owl.com",
-  /** Where contact-form inquiries are delivered (via FormSubmit) */
+  /** Where contact-form inquiries are delivered (override with the CONTACT_TO env var in Vercel) */
   formEmail: "zhockz@gmail.com",
   phonePlaceholder: "+63 9XX XXX XXXX",
   ogImage: "/assets/images/og-image.png",
   logo: "/assets/icons/icon-512.png",
 } as const;
-
-/** Auto-reply that FormSubmit emails to every person who sends an inquiry */
-export const AUTORESPONSE =
-  "Hi there! Thank you for reaching out to Creative Owl. We've received your inquiry and our team is already looking at it. " +
-  "We'll get back to you as soon as possible with ideas and a free quote. In the meantime, feel free to reply to this email " +
-  "if you'd like to add anything about your project. Talk soon! - The Creative Owl Team | Photography · Videography · Web Design & Development";

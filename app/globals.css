@@ -280,3 +280,8 @@ footer small{color:var(--mut)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js .rv{opacity:1;transform:none}.hero h1 .ln span{transform:none}
 }
+
+/* contact form: sending state */
+.btn[disabled]{opacity:.7;cursor:progress;transform:none}
+.spinner{width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:spin .8s linear infinite}
+.thanks .btn{font-family:inherit}

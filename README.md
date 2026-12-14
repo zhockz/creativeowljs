@@ -13,16 +13,9 @@ npm run dev
 ```
 Open http://localhost:3000
 
-## Build for your hosting
-```bash
-npm run build
-```
-This creates an **`out/`** folder containing a plain static website.
-Upload everything *inside* `out/` to your hosting's root folder (`public_html` / `www`).
-`npm start` previews the built `out/` folder locally.
-
-**Vercel / Netlify:** import the project and deploy; no settings needed.
-(If you later need server features on Vercel, remove `output: "export"` from `next.config.ts`.)
+## Deploy
+The site runs on **Vercel** (it needs Vercel's servers for the contact form's `/api/contact` route).
+Push to the GitHub repository linked to the Vercel project and Vercel builds and publishes it automatically.
 
 ## Where to change things
 | What | File |
@@ -44,13 +37,22 @@ Upload everything *inside* `out/` to your hosting's root folder (`public_html` /
 `app/robots.ts`, `app/sitemap.ts` and `app/manifest.ts`.
 
 ## Contact form (one-time setup)
-The form uses **FormSubmit** — no server or API keys needed.
-1. Deploy the site, then send one test inquiry from the live site.
-2. FormSubmit emails **zhockz@gmail.com** an activation link — click it.
-3. Every inquiry is then emailed to zhockz@gmail.com, and the sender gets an automatic thank-you email.
+The form sends in the background to `app/api/contact/route.ts`, which uses **Resend** (resend.com) to send:
+1. the inquiry to **zhockz@gmail.com** (Reply-To is the customer, so you can just hit Reply), and
+2. a branded thank-you email to the customer from **info@creative-owl.com**.
+The visitor stays on the page and sees a thank-you popup.
 
-The form only sends from the live domain; on `localhost` or a file preview it shows a "Preview mode" note.
-To change the receiving address, edit `formEmail` in `lib/site.ts` (the new address needs activating once).
+Setup:
+1. Create a free account at https://resend.com.
+2. **Domains → Add domain → `creative-owl.com`.** Resend shows a few DNS records (DKIM, SPF, MX on a `send` subdomain).
+   Add them in Hostinger → DNS. They don't touch your existing email or website records. Wait for "Verified".
+3. **API Keys → Create API key** (Sending access). Copy it.
+4. In **Vercel → creativeowljs → Settings → Environment Variables** add `RESEND_API_KEY` with that key
+   (Production and Preview), then **redeploy**.
+5. Send a test from the live site.
+
+Optional variables: `CONTACT_TO` (where inquiries go) and `CONTACT_FROM` (sender) — see `.env.example`.
+For local testing, copy `.env.example` to `.env.local` and fill in the key. Never commit real keys.
 
 ## Project structure
 ```
