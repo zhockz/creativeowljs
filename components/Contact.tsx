@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { OwlMark } from "./Logo";
-import { ChatPhone, Clock, Mail, PlayScreen, Send, Users } from "./Icons";
+import { ChatPhone, Facebook, Mail, PlayScreen, Send } from "./Icons";
 import { SITE } from "@/lib/site";
 
 type Status = "idle" | "sending" | "sent";
@@ -95,12 +95,11 @@ export default function Contact() {
               <span className="ic"><ChatPhone /></span>WhatsApp: {SITE.whatsappDisplay}
             </a>
             <a href={SITE.facebook} target="_blank" rel="noopener noreferrer">
-              <span className="ic"><Users /></span>facebook.com/CreativeOwl
+              <span className="ic"><Facebook /></span>facebook.com/CreativeOwl
             </a>
             <a href={SITE.youtube} target="_blank" rel="noopener noreferrer">
               <span className="ic"><PlayScreen /></span>YouTube: @CreativeOwlPH
             </a>
-            <div><span className="ic"><Clock /></span>Quick, friendly replies</div>
           </div>
         </div>
 

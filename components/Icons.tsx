@@ -16,3 +16,4 @@ export const Menu = (p: P) => (<svg {...base} width={26} height={26} {...p}><pat
 export const Users = (p: P) => (<svg {...base} {...p}><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6" /><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.1.7 3.5 2.6 3.5 5.7" /></svg>);
 export const ChatPhone = (p: P) => (<svg {...base} {...p}><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z" /><path d="M9.2 8.6c.3-.6.7-.6 1-.5l.9 2c.1.3 0 .5-.2.7l-.5.5c.5 1 1.3 1.8 2.3 2.3l.5-.5c.2-.2.4-.3.7-.2l2 .9c.2.1.3.6-.1 1-.6.7-1.4 1-2.3.8-2.1-.5-4-2.4-4.5-4.5-.2-.9.1-1.8.2-2.5z" /></svg>);
 export const PlayScreen = (p: P) => (<svg {...base} {...p}><rect x="2.5" y="5" width="19" height="14" rx="4" /><path d="M10 9.2v5.6l4.8-2.8z" /></svg>);
+export const Facebook = (p: P) => (<svg {...base} {...p}><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg>);
