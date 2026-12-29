@@ -21,7 +21,7 @@ const jsonLd = {
       logo: `${SITE.url}${SITE.logo}`,
       email: SITE.publicEmail,
       telephone: `+${SITE.whatsapp}`,
-      sameAs: [SITE.facebook],
+      sameAs: [SITE.facebook, SITE.youtube],
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "customer service",
@@ -41,7 +41,7 @@ const jsonLd = {
       logo: `${SITE.url}${SITE.logo}`,
       email: SITE.publicEmail,
       telephone: `+${SITE.whatsapp}`,
-      sameAs: [SITE.facebook],
+      sameAs: [SITE.facebook, SITE.youtube],
       areaServed: { "@type": "Country", name: "Philippines" },
       parentOrganization: { "@id": `${SITE.url}/#organization` },
       hasOfferCatalog: {

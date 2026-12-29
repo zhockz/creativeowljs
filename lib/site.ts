@@ -16,6 +16,7 @@ export const SITE = {
   /** WhatsApp number in international format, digits only (used for the wa.me link) */
   whatsapp: "639398262489",
   whatsappDisplay: "+63 939 826 2489",
+  youtube: "https://www.youtube.com/@CreativeOwlPH",
   ogImage: "/assets/images/og-image.png",
   logo: "/assets/icons/icon-512.png",
 } as const;
