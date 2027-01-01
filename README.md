@@ -32,6 +32,8 @@ Push to the GitHub repository linked to the Vercel project and Vercel builds and
 | Colours, spacing, animations | `app/globals.css` (colour variables at the top) |
 | Logo shapes | `lib/logo.ts` / `components/Logo.tsx` |
 | Icons and social preview image | `public/assets/` |
+| Portfolio page (`/portfolio`, not in the menu) | `app/portfolio/page.tsx`, styles in `app/portfolio/portfolio.css` |
+| Portfolio photos, films and services | `lib/work.json` (pictures in `public/work/`) |
 
 `robots.txt`, `sitemap.xml` and `manifest.webmanifest` are generated from
 `app/robots.ts`, `app/sitemap.ts` and `app/manifest.ts`.

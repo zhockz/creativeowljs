@@ -1,0 +1,383 @@
+{
+  "strips": [
+    {
+      "id": "portraits",
+      "label": "Portraits",
+      "pos": "50% 30%",
+      "image": {
+        "src": "/work/fb-red.jpg",
+        "width": 1068,
+        "height": 1600,
+        "alt": "Smiling woman in a white lace dress holding flowers against a red backdrop"
+      }
+    },
+    {
+      "id": "weddings",
+      "label": "Weddings",
+      "pos": "50% 40%",
+      "image": {
+        "src": "/work/bridal-veil.jpg",
+        "width": 1068,
+        "height": 1600,
+        "alt": "Bride under a soft veil holding white peonies"
+      }
+    },
+    {
+      "id": "graduation",
+      "label": "Graduation",
+      "pos": "50% 15%",
+      "image": {
+        "src": "/work/fb-gradstudio.jpg",
+        "width": 1068,
+        "height": 1600,
+        "alt": "Graduate in a black gown and green sash, studio portrait"
+      }
+    },
+    {
+      "id": "products",
+      "label": "Products",
+      "pos": "50% 55%",
+      "image": {
+        "src": "/work/fb-watchbox.jpg",
+        "width": 1060,
+        "height": 1600,
+        "alt": "Black watch in an open presentation box"
+      }
+    },
+    {
+      "id": "architecture",
+      "label": "Architecture",
+      "pos": "48% 50%",
+      "image": {
+        "src": "/work/jiwar-exterior.jpg",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Hotel tower lit up at night",
+        "caption": "Jiwar Hotel"
+      }
+    }
+  ],
+  "photo": [
+    {
+      "id": "portraits",
+      "title": "Portraits",
+      "intro": "Studio and on-location sessions, from clean headshots to full costume.",
+      "rows": [
+        [
+          {
+            "src": "/work/fb-red.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Smiling woman in a white lace dress holding flowers against a red backdrop"
+          },
+          {
+            "src": "/work/portrait-gold.jpg",
+            "width": 1200,
+            "height": 1600,
+            "alt": "Woman in a gold headscarf and patterned dress, hand on hip"
+          },
+          {
+            "src": "/work/nina.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Woman with long blonde hair holding a bouquet of white and pink roses"
+          }
+        ],
+        [
+          {
+            "src": "/work/gothic.jpg",
+            "width": 1600,
+            "height": 1067,
+            "alt": "Woman in a black and gold gothic costume in front of stone columns"
+          },
+          {
+            "src": "/work/fb-stool.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Woman seated on a wooden stool in low light"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "weddings",
+      "title": "Weddings",
+      "intro": "From bridal portraits to the walk out together.",
+      "rows": [
+        [
+          {
+            "src": "/work/bridal-veil.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Bride under a soft veil holding white peonies"
+          },
+          {
+            "src": "/work/wedding-couple.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Bride and groom in a marble hotel lobby"
+          },
+          {
+            "src": "/work/wedding-veil.jpg",
+            "width": 1200,
+            "height": 1600,
+            "alt": "Bride in a lace gown and veil with white roses"
+          }
+        ],
+        [
+          {
+            "src": "/work/walk-albalad.jpg",
+            "width": 1600,
+            "height": 1068,
+            "alt": "Couple walking hand in hand past old coral-stone houses"
+          },
+          {
+            "src": "/work/fb-garden.jpg",
+            "width": 1600,
+            "height": 1068,
+            "alt": "Bride and groom embracing in a hotel garden"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "graduation",
+      "title": "Graduation",
+      "intro": "Studio graduation portraits and full ceremony coverage.",
+      "rows": [
+        [
+          {
+            "src": "/work/fb-gradstudio.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Graduate in a black gown and green sash, studio portrait"
+          },
+          {
+            "src": "/work/fb-gradspeech.jpg",
+            "width": 1600,
+            "height": 1068,
+            "alt": "Graduate giving a speech at the podium"
+          }
+        ],
+        [
+          {
+            "src": "/work/fb-medal.jpg",
+            "width": 1600,
+            "height": 1068,
+            "alt": "Close view of a gold commencement medal on a red and gold ribbon"
+          },
+          {
+            "src": "/work/fb-gradprogram.jpg",
+            "width": 1200,
+            "height": 1600,
+            "alt": "Graduate holding up the ceremony programme"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "products",
+      "title": "Products and food",
+      "intro": "Watches, accessories and food, lit so the material and finish come through.",
+      "rows": [
+        [
+          {
+            "src": "/work/fb-watchbox.jpg",
+            "width": 1060,
+            "height": 1600,
+            "alt": "Black watch in an open presentation box"
+          },
+          {
+            "src": "/work/fb-watchpen.jpg",
+            "width": 1542,
+            "height": 1021,
+            "alt": "Steel chronograph watch with a pen and cufflinks on white"
+          }
+        ],
+        [
+          {
+            "src": "/work/jiwar-breakfast.jpg",
+            "width": 1600,
+            "height": 1068,
+            "alt": "Strawberries, baklava and macarons on hotel plates"
+          },
+          {
+            "src": "/work/product-cake.jpg",
+            "width": 1200,
+            "height": 1600,
+            "alt": "Birthday cake with a sugar bunny and flowers"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "Architecture and interiors",
+      "intro": "Hotels, shops and shared spaces, day and night.",
+      "rows": [
+        [
+          {
+            "src": "/work/jiwar-exterior.jpg",
+            "width": 1600,
+            "height": 1200,
+            "alt": "Hotel tower lit up at night",
+            "caption": "Jiwar Hotel"
+          },
+          {
+            "src": "/work/sephora-front.jpg",
+            "width": 1600,
+            "height": 1068,
+            "alt": "Curved black and white shop front in a mall",
+            "caption": "Sephora"
+          }
+        ],
+        [
+          {
+            "src": "/work/jiwar-lobby.jpg",
+            "width": 1600,
+            "height": 900,
+            "alt": "Hotel lobby with orange and blue armchairs",
+            "caption": "Jiwar Hotel lobby"
+          },
+          {
+            "src": "/work/carwan-night.jpg",
+            "width": 1600,
+            "height": 1200,
+            "alt": "Apartment building with blue neon lines at night",
+            "caption": "Carwan"
+          }
+        ],
+        [
+          {
+            "src": "/work/hotel-billiards.jpg",
+            "width": 1600,
+            "height": 1068,
+            "alt": "Games room with a pool table and painted wall",
+            "caption": "Hotel games room"
+          },
+          {
+            "src": "/work/carwan-lounge.jpg",
+            "width": 1600,
+            "height": 1068,
+            "alt": "Lounge with blue velvet sofas",
+            "caption": "Carwan lounge"
+          }
+        ]
+      ]
+    }
+  ],
+  "video": [
+    {
+      "title": "Exploring the Blue Depths",
+      "cover": {
+        "src": "/work/film-sea.jpg",
+        "width": 1024,
+        "height": 576,
+        "alt": "Silhouette of a man on a boat at sunset"
+      },
+      "href": "https://drive.google.com/file/d/1sCKvazVG9T_9kPKj1CpA6Ks8Be_-dCmA/view",
+      "credit": "Popott Buenafe"
+    },
+    {
+      "title": "Valley from the air",
+      "cover": {
+        "src": "/work/film-long.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "Green farmland below mountains, seen from a drone"
+      },
+      "href": "https://drive.google.com/file/d/1STp0KFiAU028Lr7AV5B5BpplWBLr3oew/view",
+      "credit": "Popott Buenafe"
+    },
+    {
+      "title": "Park from the air",
+      "cover": {
+        "src": "/work/film-six.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "Large green park between desert roads, seen from a drone"
+      },
+      "href": "https://drive.google.com/file/d/1XNe0gszw2yO5GO2qP9OBQOgp-gfTIcol/view",
+      "credit": "Popott Buenafe"
+    },
+    {
+      "title": "Social media ads",
+      "cover": {
+        "src": "/work/film-ads.jpg",
+        "width": 672,
+        "height": 378,
+        "alt": "Man in a blue jacket aiming a camera"
+      },
+      "href": "https://drive.google.com/file/d/153dhUKp9wpoBlR8w3GXL_vMg4ngacGAJ/view",
+      "credit": "Popott Buenafe"
+    },
+    {
+      "title": "ACWA reel",
+      "cover": {
+        "src": "/work/film-acwa.jpg",
+        "width": 870,
+        "height": 490,
+        "alt": "Engineer holding a white helmet beside flagpoles"
+      },
+      "href": "https://drive.google.com/file/d/1CTpBPWssZmCrJ3TaSauUl4gHsiwaYUC4/view",
+      "credit": "Popott Buenafe"
+    },
+    {
+      "title": "Nabeela Villa",
+      "cover": {
+        "src": "/work/reel-interior.jpg",
+        "width": 960,
+        "height": 540,
+        "alt": "Formal dining room with a long table and chandelier"
+      },
+      "href": "https://www.facebook.com/reel/713061513112584",
+      "credit": "Francis Ting and Lois Cristobal"
+    },
+    {
+      "title": "iCare Batch 5 commencement",
+      "cover": {
+        "src": "/work/reel-ceremony.jpg",
+        "width": 960,
+        "height": 540,
+        "alt": "Seated graduates in caps and green sashes"
+      },
+      "href": "https://www.facebook.com/reel/608160120815026"
+    },
+    {
+      "title": "Total Care International, Batch 67",
+      "cover": {
+        "src": "/work/reel-honors.jpg",
+        "width": 960,
+        "height": 540,
+        "alt": "Graduate in a maroon gown walking in with her escort"
+      },
+      "href": "https://www.facebook.com/reel/1284499342335976",
+      "credit": "Francis Ting, Memoria Photography + Video"
+    },
+    {
+      "title": "Total Care International, Batch 62",
+      "cover": {
+        "src": "/work/reel-diploma.jpg",
+        "width": 960,
+        "height": 540,
+        "alt": "Graduate receiving her certificate beside faculty"
+      },
+      "href": "https://www.facebook.com/reel/299677552248496",
+      "credit": "Francis Ting"
+    }
+  ],
+  "services": [
+    {
+      "title": "Photography",
+      "text": "Portraits and headshots, weddings and events, product and e-commerce, food and lifestyle, corporate and branding, professional retouching."
+    },
+    {
+      "title": "Videography",
+      "text": "Brand and promo films, event and wedding films, reels and shorts, interviews and testimonials, drone footage, editing and colour grading."
+    },
+    {
+      "title": "Web design and development",
+      "text": "UI and UX design, business and portfolio sites, landing pages, e-commerce stores, SEO, hosting and care."
+    }
+  ]
+}

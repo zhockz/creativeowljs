@@ -1,0 +1,107 @@
+/* Portfolio page styles.
+   Everything is scoped to .pf (the page wrapper) and uses pf- class names,
+   so it never clashes with the homepage styles in app/globals.css. */
+.pf {
+  --bg: #0b0b0c;
+  --bg2: #111113;
+  --card: #151518;
+  --line: rgb(255 255 255 / 0.08);
+  --mut: #a1a1aa;
+  --red: #e5202e;
+  --red2: #ff3b47;
+  --tx: #f4f4f5;
+  --r: 20px;
+  background: var(--bg);
+  color: var(--tx);
+  font: 17px/1.6 var(--font-poppins), system-ui, sans-serif;
+}
+html:has(.pf) { scroll-padding-top: 76px; }
+.pf * { box-sizing: border-box; min-width: 0; }
+.pf h1, .pf h2, .pf h3, .pf p, .pf figure { margin: 0; }
+.pf a { color: inherit; text-decoration: underline; }
+.pf img { display: block; }
+.pf :focus-visible { outline: 3px solid var(--red2); outline-offset: 3px; }
+
+/* neutralise homepage element styles (section, nav, footer, h2) inside the portfolio */
+.pf section { position: static; padding: 0; }
+.pf nav { position: static; padding: 0; background: none; border: 0; transition: none; z-index: auto; }
+.pf footer { border-top: 0; padding: 0; }
+
+.pf .pf-wrap { max-width: 1280px; margin: 0 auto; padding-inline: clamp(16px, 2.6vw, 32px); }
+
+.pf .pf-header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgb(11 11 12 / 0.94);
+  border-bottom: 1px solid var(--line);
+}
+.pf .pf-header-row { display: flex; align-items: center; justify-content: space-between; gap: 4px 24px; min-height: 76px; flex-wrap: wrap; }
+.pf .pf-brand { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; }
+.pf .pf-brand b { color: var(--red2); font-weight: inherit; }
+.pf nav { display: flex; gap: 4px 26px; font-size: 16px; font-weight: 500; }
+.pf nav a { padding: 10px 0; text-decoration: none; white-space: nowrap; }
+.pf nav a:hover { color: var(--red2); }
+
+.pf .pf-hero { padding: 64px 0 88px; background: radial-gradient(60% 70% at 85% 0%, rgb(229 32 46 / 0.24), transparent 70%); }
+.pf .pf-hero-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 64px; margin-bottom: 44px; }
+.pf h1 { font-size: clamp(42px, 6vw, 76px); font-weight: 800; line-height: 1.02; letter-spacing: -0.04em; }
+.pf h1 span { color: var(--red); }
+.pf .pf-intro { max-width: 440px; }
+.pf .pf-intro p { font-size: 18px; color: var(--mut); }
+.pf .pf-intro .pf-former { margin-bottom: 10px; font-size: 20px; font-weight: 600; line-height: 1.35; color: var(--tx); }
+.pf .pf-strips { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.pf .pf-strips a { position: relative; height: 500px; overflow: hidden; border-radius: var(--r); text-decoration: none; }
+.pf .pf-strips img { width: 100%; height: 100%; object-fit: cover; }
+.pf .pf-strips span { position: absolute; left: 14px; bottom: 14px; padding: 8px 16px; border-radius: 999px; background: var(--bg); font-size: 16px; font-weight: 600; }
+.pf .pf-strips a:hover span { background: #c81824; }
+
+.pf .pf-band { padding: 88px 0; border-top: 1px solid var(--line); }
+.pf #photo .pf-band:nth-child(odd), .pf #web { background: var(--bg2); }
+.pf .pf-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 48px; margin-bottom: 32px; }
+.pf h2 { font-size: clamp(32px, 4.2vw, 50px); font-weight: 700; line-height: 1.08; letter-spacing: -0.03em; margin: 0; }
+.pf .pf-head p { max-width: 460px; color: var(--mut); }
+
+.pf .pf-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.pf .pf-row + .pf-row { margin-top: 12px; }
+.pf .pf-photo { display: block; width: 100%; padding: 0; border: 0; border-radius: 14px; overflow: hidden; background: var(--card); cursor: zoom-in; }
+.pf .pf-photo img { width: 100%; height: 100%; object-fit: cover; }
+.pf figcaption { padding: 8px 2px 10px; font-size: 15px; color: var(--mut); }
+
+.pf .pf-viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 16px; border: 0; background: rgb(11 11 12 / 0.96); color: var(--tx); }
+.pf .pf-viewer[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+.pf .pf-viewer img { max-width: 100%; max-height: calc(100dvh - 108px); width: auto; height: auto; min-height: 0; object-fit: contain; border-radius: 10px; }
+.pf .pf-viewer-bar { display: flex; gap: 10px; }
+
+.pf .pf-films { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.pf .pf-film { border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--card); text-decoration: none; }
+.pf .pf-film:hover { border-color: var(--red); }
+.pf .pf-cover { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; }
+.pf .pf-cover img { width: 100%; height: 100%; object-fit: cover; }
+.pf .pf-cover svg { position: absolute; left: 14px; bottom: 14px; }
+.pf .pf-film-text { display: block; padding: 16px 18px 20px; }
+.pf .pf-film-text strong { display: block; font-size: 18px; font-weight: 600; line-height: 1.35; }
+.pf .pf-more { margin-top: 32px; }
+
+.pf .pf-services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.pf .pf-services div { padding: 32px; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); }
+.pf h3 { margin-bottom: 10px; font-size: 22px; font-weight: 600; line-height: 1.25; }
+.pf .pf-services p { color: var(--mut); }
+
+.pf .pf-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 11px 22px; border: 1px solid transparent; border-radius: 999px; background: #d81c2a; color: #fff; font: 600 16px/1.3 var(--font-poppins), system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+.pf .pf-btn:hover { background: #b9131f; }
+.pf .pf-btn.pf-ghost { border-color: rgb(255 255 255 / 0.2); background: transparent; }
+.pf .pf-btn.pf-ghost:hover { border-color: var(--red2); }
+.pf .pf-contact { padding: 104px 0; border-top: 1px solid var(--line); background: radial-gradient(70% 110% at 15% 100%, rgb(229 32 46 / 0.32), transparent 70%); }
+.pf .pf-contact h2 { max-width: 760px; margin-bottom: 36px; font-size: clamp(36px, 5.2vw, 66px); font-weight: 800; }
+.pf .pf-contact-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+@media (max-width: 1000px) { .pf .pf-films { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pf .pf-strips a { height: 380px; } }
+@media (max-width: 760px) {
+  .pf .pf-header-row { padding-block: 10px 2px; }
+  .pf nav { gap: 0 20px; font-size: 15px; }
+  .pf .pf-hero { padding: 40px 0 64px; }
+  .pf .pf-strips, .pf .pf-services { grid-template-columns: 1fr; }
+  .pf .pf-strips a { height: 150px; }
+  .pf .pf-band { padding: 64px 0; }
+  html:has(.pf) { scroll-padding-top: 100px; }
+}
+@media (max-width: 640px) { .pf .pf-films { grid-template-columns: 1fr; } }
