@@ -120,11 +120,15 @@ html:has(.pf) { scroll-padding-top: 76px; }
 .pf nav a:hover::after { transform: scaleX(1); transform-origin: left; }
 
 /* hero subject cards: lift, photo zooms, label slides up */
-.pf .pf-strips a { transition: transform .45s var(--ease), box-shadow .45s var(--ease); }
-.pf .pf-strips img { transition: transform .8s var(--ease), filter .5s; }
-.pf .pf-strips span { transition: transform .35s var(--ease), background .25s; }
-.pf .pf-strips a:hover { transform: translateY(-8px); box-shadow: 0 24px 50px -22px rgb(229 32 46 / .6); }
-.pf .pf-strips a:hover img { transform: scale(1.08); filter: brightness(1.08); }
+.pf .pf-strips a { isolation: isolate; transform: translateZ(0); will-change: transform; transition: transform .6s var(--ease); }
+/* glow and light tint are separate layers that only fade, so hover stays on the GPU and never stutters */
+.pf .pf-strips a::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; box-shadow: 0 24px 50px -22px rgb(229 32 46 / .6); opacity: 0; transition: opacity .6s var(--ease); }
+.pf .pf-strips a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(to top, rgb(229 32 46 / .28), rgb(255 255 255 / .04) 55%, transparent); opacity: 0; transition: opacity .6s var(--ease); pointer-events: none; }
+.pf .pf-strips img { will-change: transform; backface-visibility: hidden; transition: transform 1s var(--ease); }
+.pf .pf-strips span { z-index: 1; transition: transform .45s var(--ease), background .3s; }
+.pf .pf-strips a:hover { transform: translateY(-8px); }
+.pf .pf-strips a:hover::before, .pf .pf-strips a:hover::after { opacity: 1; }
+.pf .pf-strips a:hover img { transform: scale(1.08); }
 .pf .pf-strips a:hover span { transform: translateY(-4px); }
 
 /* gallery photos: gentle zoom with a red ring */
@@ -168,19 +172,18 @@ html:has(.pf) { scroll-padding-top: 76px; }
 .pf .pf-hero::after { content: ""; position: absolute; width: 520px; height: 520px; right: -140px; top: -200px; border-radius: 50%; background: rgb(229 32 46 / .22); filter: blur(80px); pointer-events: none; animation: pf-drift 14s ease-in-out infinite; }
 .pf .pf-hero .pf-wrap { position: relative; z-index: 1; }
 @keyframes pf-drift { 50% { transform: translate(-70px, 60px) scale(1.15); } }
-.pf h1 { animation: pf-rise 1s var(--ease) both; }
+.pf h1 { animation: pf-rise 1s var(--ease) backwards; }
 .pf h1 span { display: inline-block; animation: pf-glow 3.5s ease-in-out 1.2s infinite; }
-.pf .pf-intro { animation: pf-rise 1s var(--ease) .2s both; }
-.pf .pf-strips a { animation: pf-deal .9s var(--ease) both; }
+.pf .pf-intro { animation: pf-rise 1s var(--ease) .2s backwards; }
+.pf .pf-strips a { animation: pf-deal .9s var(--ease) backwards; }
 .pf .pf-strips a:nth-child(2) { animation-delay: .1s; }
 .pf .pf-strips a:nth-child(3) { animation-delay: .2s; }
 .pf .pf-strips a:nth-child(4) { animation-delay: .3s; }
 .pf .pf-strips a:nth-child(5) { animation-delay: .4s; }
 .pf .pf-strips img { animation: pf-kenburns 16s ease-in-out infinite alternate; }
-.pf .pf-strips a:hover img { animation-play-state: paused; }
 @keyframes pf-rise { from { opacity: 0; transform: translateY(30px); } }
 @keyframes pf-deal { from { opacity: 0; transform: translateY(60px) rotate(2deg); } }
-@keyframes pf-kenburns { to { object-position: 50% 30%; scale: 1.06; } }
+@keyframes pf-kenburns { from { scale: 1; } to { scale: 1.06; } }
 @keyframes pf-glow { 50% { text-shadow: 0 0 28px rgb(229 32 46 / .55); } }
 
 /* sliding red underline on section titles once they appear */
