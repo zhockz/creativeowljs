@@ -269,7 +269,7 @@ form .btn{grid-column:1/-1;justify-content:center;padding:17px}
 /* ---------- FOOTER ---------- */
 footer{border-top:1px solid var(--line);padding:50px 0 34px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-footer .wm{height:58px;width:auto}
+footer .wm{height:40px;width:auto}
 .foot-brand{display:flex;align-items:center;gap:14px}
 .foot-brand .mark{height:64px;width:auto;display:block}
 footer small{color:var(--mut)}

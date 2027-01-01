@@ -14,12 +14,12 @@
     {
       "id": "weddings",
       "label": "Weddings",
-      "pos": "50% 40%",
+      "pos": "50% 25%",
       "image": {
-        "src": "/work/bridal-veil.jpg",
+        "src": "/work/bridal-portrait.jpg",
         "width": 1068,
         "height": 1600,
-        "alt": "Bride under a soft veil holding white peonies"
+        "alt": "Bride in a pearl crown and strapless lace gown, hand resting on her cheek"
       }
     },
     {
@@ -106,10 +106,10 @@
       "rows": [
         [
           {
-            "src": "/work/bridal-veil.jpg",
+            "src": "/work/bridal-portrait.jpg",
             "width": 1068,
             "height": 1600,
-            "alt": "Bride under a soft veil holding white peonies"
+            "alt": "Bride in a pearl crown and strapless lace gown, hand resting on her cheek"
           },
           {
             "src": "/work/wedding-couple.jpg",
