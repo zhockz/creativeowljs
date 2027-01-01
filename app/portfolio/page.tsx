@@ -43,8 +43,8 @@ export default function PortfolioPage() {
             <div className="pf-intro">
               <p className="pf-former">Formerly known as Lois Cristobal Photography</p>
               <p>
-                What began with one photographer is now a full creative team. Same sharp eye, now
-                behind your photos, films and website. Pick a subject and take a look.
+                What started with one photographer and one camera is now a full creative team. Same
+                sharp eye, now behind your photos, films and website. Pick a subject below and dive in.
               </p>
             </div>
           </div>
@@ -86,14 +86,14 @@ export default function PortfolioPage() {
             <div className="pf-head">
               <h2>Video</h2>
               <p>
-                From sunset seas to graduation day, every story deserves to move. Watch our own
-                films and our projects in collaboration with Popott Buenafe.
+                From sunset seas to graduation day, every story deserves to move. Press play on our
+                own films and our collaborations with <strong className="pf-credit">Popott Buenafe</strong>,
+                where cinematic visuals meet real emotion.
               </p>
             </div>
             <Films films={films} />
             <p className="pf-more">
-              More films: <a href="https://www.facebook.com/CreativeOwl/reels/">Facebook reels</a>{" "}
-              and <a href="https://www.youtube.com/@CreativeOwlPH">YouTube</a>
+              More films: <a href="https://www.facebook.com/CreativeOwl/" target="_blank" rel="noopener">Facebook</a>
             </p>
           </div>
         </section>
@@ -103,7 +103,8 @@ export default function PortfolioPage() {
             <div className="pf-head">
               <h2>What we offer</h2>
               <p>
-                One team for the photos, the film and the website they live on. See our own build at{" "}
+                Why juggle three teams when one can do it all? We shoot the photos, film the video and
+                build the website they live on, so your brand looks sharp everywhere. See our own build at{" "}
                 <a href="https://creative-owl.com">creative-owl.com</a>.
               </p>
             </div>
@@ -121,7 +122,7 @@ export default function PortfolioPage() {
 
       <footer id="contact" className="pf-contact">
         <div className="pf-wrap">
-          <h2>Tell us what you&apos;re planning.</h2>
+          <h2>Got something in mind? Let&apos;s bring it to life.</h2>
           <div className="pf-contact-row">
             <a className="pf-btn" href="mailto:info@creative-owl.com">info@creative-owl.com</a>
             <a className="pf-btn pf-ghost" href="https://wa.me/639398262489">WhatsApp +63 939 826 2489</a>

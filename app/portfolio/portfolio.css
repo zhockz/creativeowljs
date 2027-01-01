@@ -22,6 +22,8 @@ html:has(.pf) { scroll-padding-top: 76px; }
 .pf img { display: block; }
 .pf :focus-visible { outline: 3px solid var(--red2); outline-offset: 3px; }
 
+/* Hover animations are collected at the end of this file. */
+
 /* neutralise homepage element styles (section, nav, footer, h2) inside the portfolio */
 .pf section { position: static; padding: 0; }
 .pf nav { position: static; padding: 0; background: none; border: 0; transition: none; z-index: auto; }
@@ -59,6 +61,7 @@ html:has(.pf) { scroll-padding-top: 76px; }
 .pf .pf-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 48px; margin-bottom: 32px; }
 .pf h2 { font-size: clamp(32px, 4.2vw, 50px); font-weight: 700; line-height: 1.08; letter-spacing: -0.03em; margin: 0; }
 .pf .pf-head p { max-width: 460px; color: var(--mut); }
+.pf .pf-credit { color: var(--red); font-weight: 700; }
 
 .pf .pf-row { display: flex; flex-wrap: wrap; gap: 12px; }
 .pf .pf-row + .pf-row { margin-top: 12px; }
@@ -105,3 +108,57 @@ html:has(.pf) { scroll-padding-top: 76px; }
   html:has(.pf) { scroll-padding-top: 100px; }
 }
 @media (max-width: 640px) { .pf .pf-films { grid-template-columns: 1fr; } }
+
+/* ---------- Hover animations ---------- */
+/* Shared easing; everything is switched off for people who ask for reduced motion (bottom). */
+.pf { --ease: cubic-bezier(.2, .8, .2, 1); }
+
+/* header: owl tilts, links get a sliding red underline */
+.pf .pf-brand svg { transition: transform .4s var(--ease); }
+.pf .pf-brand:hover svg { transform: rotate(-10deg) scale(1.1); }
+.pf nav a { position: relative; transition: color .25s; }
+.pf nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 2px; background: var(--red2); transform: scaleX(0); transform-origin: right; transition: transform .35s var(--ease); }
+.pf nav a:hover::after { transform: scaleX(1); transform-origin: left; }
+
+/* hero subject cards: lift, photo zooms, label slides up */
+.pf .pf-strips a { transition: transform .45s var(--ease), box-shadow .45s var(--ease); }
+.pf .pf-strips img { transition: transform .8s var(--ease), filter .5s; }
+.pf .pf-strips span { transition: transform .35s var(--ease), background .25s; }
+.pf .pf-strips a:hover { transform: translateY(-8px); box-shadow: 0 24px 50px -22px rgb(229 32 46 / .6); }
+.pf .pf-strips a:hover img { transform: scale(1.08); filter: brightness(1.08); }
+.pf .pf-strips a:hover span { transform: translateY(-4px); }
+
+/* gallery photos: gentle zoom with a red ring */
+.pf .pf-photo { transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
+.pf .pf-photo img { transition: transform .7s var(--ease), filter .4s; }
+.pf .pf-photo:hover { transform: translateY(-4px); box-shadow: 0 0 0 2px var(--red), 0 20px 40px -20px rgb(0 0 0 / .8); }
+.pf .pf-photo:hover img { transform: scale(1.05); filter: brightness(1.06); }
+
+/* film cards: lift, cover zooms, play button pulses */
+.pf .pf-film { transition: transform .4s var(--ease), border-color .3s, box-shadow .4s var(--ease); }
+.pf .pf-cover img { transition: transform .7s var(--ease); }
+.pf .pf-cover svg { transition: transform .35s var(--ease); }
+.pf .pf-film:hover { transform: translateY(-6px); box-shadow: 0 24px 46px -24px rgb(229 32 46 / .55); }
+.pf .pf-film:hover .pf-cover img { transform: scale(1.06); }
+.pf .pf-film:hover .pf-cover svg { transform: scale(1.18); animation: pf-pulse 1.2s ease-out infinite; border-radius: 50%; }
+@keyframes pf-pulse { 0% { box-shadow: 0 0 0 0 rgb(229 32 46 / .6); } 100% { box-shadow: 0 0 0 16px rgb(229 32 46 / 0); } }
+
+/* service cards: lift, red edge, heading turns red */
+.pf .pf-services div { transition: transform .4s var(--ease), border-color .3s, box-shadow .4s var(--ease); }
+.pf .pf-services h3 { transition: color .3s; }
+.pf .pf-services div:hover { transform: translateY(-6px); border-color: rgb(229 32 46 / .6); box-shadow: 0 22px 44px -24px rgb(229 32 46 / .5); }
+.pf .pf-services div:hover h3 { color: var(--red2); }
+
+/* buttons: lift with a glow */
+.pf .pf-btn { transition: transform .25s var(--ease), background .25s, border-color .25s, box-shadow .25s; }
+.pf .pf-btn:hover { transform: translateY(-3px); box-shadow: 0 12px 26px -12px rgb(229 32 46 / .7); }
+
+/* text links: colour shift */
+.pf .pf-head p a, .pf .pf-more a { transition: color .25s; }
+.pf .pf-head p a:hover, .pf .pf-more a:hover { color: var(--red2); }
+
+@media (prefers-reduced-motion: reduce) {
+  .pf *, .pf *::before, .pf *::after { transition: none !important; animation: none !important; }
+  .pf .pf-strips a:hover, .pf .pf-photo:hover, .pf .pf-film:hover, .pf .pf-services div:hover, .pf .pf-btn:hover { transform: none; }
+  .pf .pf-strips a:hover img, .pf .pf-photo:hover img, .pf .pf-film:hover .pf-cover img { transform: none; }
+}
