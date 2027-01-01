@@ -319,3 +319,29 @@ a:hover>.nav-owl svg,.nav-owl:hover svg{animation:owl-hop .6s cubic-bezier(.2,.8
 .why-cta .btn svg{transition:transform .3s}
 .why-cta .btn:hover svg{transform:translateX(5px)}
 @media(max-width:700px){.why-cta{padding:22px}.why-cta .btn{width:100%;justify-content:center}}
+
+/* ---------- PORTFOLIO + PACKAGES HEADER MENU (burger at 900px and below, like the homepage) ---------- */
+.page-burger{display:none}
+@media (max-width:900px){
+  .pf .pf-header .pf-header-row,.pk .pk-header .pk-header-row{flex-wrap:nowrap;padding-block:0;min-height:68px}
+  .pf .pf-header .page-nav,.pk .pk-header .page-nav{order:4;width:auto;margin-left:0}
+  .pf .pf-header .page-nav{margin-left:auto}
+  .pk .pk-header .pk-currency{order:2;margin-left:auto}
+  .pf .pf-brand,.pk .pk-brand,.pk .pk-currency,.pk .pk-cur-switch,.page-nav{flex:none;white-space:nowrap}
+  .pk .pk-header-row{column-gap:10px}
+  .page-burger{display:grid;place-content:center;gap:5px;width:44px;height:44px;margin-right:-8px;padding:0;border:0;border-radius:12px;background:none;cursor:pointer}
+  .page-burger span{display:block;width:24px;height:2px;border-radius:2px;background:#fff;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .25s,width .3s}
+  .page-burger span:nth-child(3){width:16px}
+  .page-nav.open .page-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .page-nav.open .page-burger span:nth-child(2){opacity:0}
+  .page-nav.open .page-burger span:nth-child(3){width:24px;transform:translateY(-7px) rotate(-45deg)}
+  .pf .pf-header .page-nav nav,.pk .pk-header .page-nav nav{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;gap:0;width:auto;margin:0;padding:6px 0 10px;background:#0B0B0C;border-bottom:1px solid rgba(255,255,255,.08);box-shadow:0 24px 40px -20px #000;font-size:16px;
+    opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .3s,transform .35s cubic-bezier(.2,.8,.2,1),visibility .3s}
+  .pf .pf-header .page-nav.open nav,.pk .pk-header .page-nav.open nav{opacity:1;visibility:visible;transform:none}
+  .pf .pf-header .page-nav nav a,.pk .pk-header .page-nav nav a{padding:15px 6vw;border-top:1px solid rgba(255,255,255,.08);white-space:normal}
+  .pf .pf-header .page-nav nav a::after,.pk .pk-header .page-nav nav a::after{display:none}
+  .pk .pk-header .page-nav nav a.on{color:#FF3B47;background:rgba(229,32,46,.06)}
+  html:has(.pf),html:has(.pk){scroll-padding-top:76px}
+}
+@media (max-width:420px){.pk .pk-brand{font-size:16px;gap:8px}.pk .pk-brand .nav-owl svg{width:34px}.pk .pk-cur-switch{--w:38px}}
+@media (prefers-reduced-motion:reduce){.page-burger span,.page-nav nav{transition:none!important}}

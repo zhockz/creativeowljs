@@ -1,4 +1,5 @@
 import NavOwl from "../NavOwl";
+import PageNav from "../PageNav";
 
 const links = [
   { href: "#photo", label: "Photo" },
@@ -18,13 +19,7 @@ export default function Header() {
             Creative <b>Owl</b>
           </span>
         </a>
-        <nav aria-label="Main">
-          {links.map((l) => (
-            <a key={l.href} href={l.href}>
-              {l.label}
-            </a>
-          ))}
-        </nav>
+        <PageNav links={links} label="Main" />
       </div>
     </header>
   );

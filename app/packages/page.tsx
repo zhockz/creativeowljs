@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "lenis/dist/lenis.css";
 import "./packages.css";
 import NavOwl from "@/components/NavOwl";
+import PageNav from "@/components/PageNav";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import { OwlMark } from "@/components/Logo";
@@ -116,11 +117,7 @@ export default function PackagesPage() {
             <NavOwl />
             <span>Creative <b>Owl</b></span>
           </a>
-          <nav aria-label="Packages">
-            {links.map((l) => (
-              <a key={l.href} href={l.href}>{l.label}</a>
-            ))}
-          </nav>
+          <PageNav links={links} label="Packages" />
           <CurrencySwitch />
         </div>
       </header>

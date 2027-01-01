@@ -105,7 +105,7 @@ html:has(.pf) { scroll-padding-top: 76px; }
   .pf .pf-strips, .pf .pf-services { grid-template-columns: 1fr; }
   .pf .pf-strips a { height: 150px; }
   .pf .pf-band { padding: 64px 0; }
-  html:has(.pf) { scroll-padding-top: 100px; }
+  html:has(.pf) { scroll-padding-top: 80px; }
 }
 @media (max-width: 640px) { .pf .pf-films { grid-template-columns: 1fr; } }
 
