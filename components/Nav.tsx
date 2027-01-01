@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { OwlMark, Wordmark } from "./Logo";
+import { Wordmark } from "./Logo";
+import NavOwl from "./NavOwl";
 import { Menu } from "./Icons";
 
 const LINKS = [
@@ -26,7 +27,7 @@ export default function Nav() {
     <nav className={solid ? "solid" : undefined}>
       <div className="wrap">
         <a href="#top" className="brand" aria-label="Creative Owl home">
-          <OwlMark className="mark-sm" eyeClass="e2" />
+          <NavOwl />
           <Wordmark className="wm-sm" tagline={false} />
         </a>
         <div className={`links${open ? " open" : ""}`}>

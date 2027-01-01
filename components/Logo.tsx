@@ -26,8 +26,8 @@ export function OwlMark({ className = "mark", eyeClass = "eye" }: { className?: 
   );
 }
 
-/** "Creative Owl" wordmark, optionally with the DIGITAL MEDIA tagline. */
-export function Wordmark({ className = "wm", tagline = true }: { className?: string; tagline?: boolean }) {
+/** "Creative Owl" wordmark. */
+export function Wordmark({ className = "wm", tagline = false }: { className?: string; tagline?: boolean }) {
   return (
     <svg className={className} viewBox={tagline ? WORDMARK.viewBox : WORDMARK.viewBoxNoTag} role="img" aria-label="Creative Owl">
       <path d={WORDMARK.creative} fill="#fff" />

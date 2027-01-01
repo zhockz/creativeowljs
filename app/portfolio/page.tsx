@@ -3,7 +3,10 @@ import type { Metadata } from "next";
 import "lenis/dist/lenis.css";
 import "./portfolio.css";
 import Header from "@/components/portfolio/Header";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/portfolio/SmoothScroll";
+import PortfolioEffects from "@/components/portfolio/PortfolioEffects";
 import Gallery from "@/components/portfolio/Gallery";
 import Films from "@/components/portfolio/Films";
 import { films, photoSections, services, strips } from "@/lib/work";
@@ -12,7 +15,7 @@ import { SITE } from "@/lib/site";
 // /portfolio — deliberately not linked from the homepage menu.
 export const metadata: Metadata = {
   title: "Portfolio | Creative Owl",
-  description: "Selected photography, video and web work by Creative Owl, a digital media studio.",
+  description: "Selected photography, video and web work by Creative Owl, a creative studio.",
   alternates: { canonical: "/portfolio" },
   openGraph: {
     type: "website",
@@ -20,15 +23,17 @@ export const metadata: Metadata = {
     locale: "en_PH",
     url: "/portfolio",
     title: "Portfolio | Creative Owl",
-    description: "Selected photography, video and web work by Creative Owl, a digital media studio.",
+    description: "Selected photography, video and web work by Creative Owl, a creative studio.",
     images: [{ url: SITE.ogImage, width: 1200, height: 630, alt: "Creative Owl portfolio" }],
   },
 };
 
 export default function PortfolioPage() {
   return (
-    <div className="pf">
+    <>
+    <div className="pf" id="top">
       <SmoothScroll />
+      <PortfolioEffects />
       <Header />
       <main>
         <section className="pf-hero">
@@ -120,16 +125,15 @@ export default function PortfolioPage() {
         </section>
       </main>
 
-      <footer id="contact" className="pf-contact">
-        <div className="pf-wrap">
-          <h2>Got something in mind? Let&apos;s bring it to life.</h2>
-          <div className="pf-contact-row">
-            <a className="pf-btn" href="mailto:info@creative-owl.com">info@creative-owl.com</a>
-            <a className="pf-btn pf-ghost" href="https://wa.me/639398262489">WhatsApp +63 939 826 2489</a>
-            <a className="pf-btn pf-ghost" href="https://www.facebook.com/CreativeOwl">facebook.com/CreativeOwl</a>
-          </div>
-        </div>
-      </footer>
     </div>
+    <Contact
+      eyebrow="Like what you see?"
+      title="Your story could be"
+      highlight="next"
+      end="."
+      lead="Saw a shot or a film you loved? Tell us what you have in mind and we'll create something just as striking for you, with fresh ideas and a free quote."
+    />
+    <Footer />
+    </>
   );
 }

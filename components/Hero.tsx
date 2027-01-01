@@ -19,7 +19,7 @@ function Lens() {
       <g className="spin"><circle cx="200" cy="200" r="182" fill="none" stroke="#3f3f46" strokeWidth={10} strokeDasharray="2 6" /></g>
       <g className="spin rev"><circle cx="200" cy="200" r="164" fill="none" stroke="#E5202E" strokeWidth={2} strokeDasharray="40 14 4 14" opacity={0.9} /></g>
       <text style={{ fontFamily: "var(--font-mono), monospace" }} fontSize="11" fill="#71717a" letterSpacing="3">
-        <textPath href="#tp" startOffset="0">CREATIVE OWL · 35mm f/1.4 · DIGITAL MEDIA · ∞ · 4K · </textPath>
+        <textPath href="#tp" startOffset="0">CREATIVE OWL · 35mm f/1.4 · PHOTO · VIDEO · WEB · 4K · </textPath>
       </text>
       <path id="tp" d="M200,200 m-150,0 a150,150 0 1,1 300,0 a150,150 0 1,1 -300,0" fill="none" />
       <circle cx="200" cy="200" r="138" fill="url(#glass)" stroke="#000" strokeWidth={4} />
@@ -52,7 +52,7 @@ export default function Hero() {
             <span className="ln"><span className="red">We code.</span></span>
           </h1>
           <p className="lead">
-            Creative Owl is a digital media studio in the Philippines that brings your brand to life with striking photography,
+            Creative Owl is a creative studio in the Philippines that brings your brand to life with striking photography,
             cinematic video, and websites that look sharp and perform even better — all under one roof.
           </p>
           <div className="cta">

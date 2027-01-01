@@ -11,7 +11,19 @@ type Status = "idle" | "sending" | "sent";
  * Contact form. Sends in the background to /api/contact (app/api/contact/route.ts), which emails
  * the inquiry to Creative Owl and a thank-you to the customer, then shows a thank-you popup.
  */
-export default function Contact() {
+type Intro = { eyebrow?: string; title?: string; highlight?: string; end?: string; lead?: string };
+
+/** Intro text above the form. Each page passes its own; these are the homepage's. */
+const HOME: Required<Intro> = {
+  eyebrow: "Contact us",
+  title: "Let's create something",
+  highlight: "unforgettable",
+  end: ".",
+  lead: "Got an idea, a date or just a feeling? Tell us about it and we'll come back quickly with ideas and a free quote.",
+};
+
+export default function Contact(props: Intro) {
+  const intro = { ...HOME, ...props };
   const formRef = useRef<HTMLFormElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
   const openedAt = useRef(Date.now());
@@ -20,6 +32,20 @@ export default function Contact() {
   const [sentName, setSentName] = useState("");
 
   const closeModal = () => setStatus("idle");
+  const sectionRef = useRef<HTMLElement>(null);
+
+  // Slide-in on scroll for this section's .rv blocks, so the form also animates on the
+  // portfolio and packages pages (the homepage's ClientEffects does the same; adding "on" twice is harmless).
+  useEffect(() => {
+    const els = sectionRef.current?.querySelectorAll(".rv");
+    if (!els?.length) return;
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }),
+      { threshold: 0.15 },
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
 
   // Popup: focus the close button, close on Escape, lock page scroll while open
   useEffect(() => {
@@ -83,12 +109,12 @@ export default function Contact() {
   const sending = status === "sending";
 
   return (
-    <section className="contact" id="contact" style={{ background: "var(--bg2)", borderTop: "1px solid var(--line)" }}>
+    <section ref={sectionRef} className="contact" id="contact" style={{ background: "var(--bg2)", borderTop: "1px solid var(--line)" }}>
       <div className="wrap">
         <div className="rv">
-          <span className="eyebrow">Contact us</span>
-          <h2>Let&apos;s create something <span className="red">unforgettable</span>.</h2>
-          <p className="lead">Tell us about your project and we&apos;ll get back to you shortly with ideas and a free quote.</p>
+          <span className="eyebrow">{intro.eyebrow}</span>
+          <h2>{intro.title} <span className="red">{intro.highlight}</span>{intro.end}</h2>
+          <p className="lead">{intro.lead}</p>
           <div className="info">
             <a href={`mailto:${SITE.publicEmail}`}><span className="ic"><Mail /></span>{SITE.publicEmail}</a>
             <a href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener noreferrer">

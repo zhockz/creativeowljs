@@ -1,4 +1,4 @@
-import { Bolt, Heart, Target } from "./Icons";
+import { ArrowRight, Bolt, Heart, Target } from "./Icons";
 
 const CARDS = [
   { Icon: Target, title: "All-in-one studio", text: "Photo, video and web from one team, so your visuals and your website tell the same story." },
@@ -39,6 +39,10 @@ export default function Why() {
               <span>{c.label}</span>
             </div>
           ))}
+        </div>
+        <div className="why-cta rv">
+          <p>Seeing is believing. Browse the photos, films and websites we&apos;ve made.</p>
+          <a href="/portfolio" className="btn btn-red">View our portfolio <ArrowRight /></a>
         </div>
       </div>
     </section>

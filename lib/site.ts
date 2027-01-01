@@ -5,7 +5,7 @@ export const SITE = {
   title: "Creative Owl | Photography, Videography & Web Design Philippines",
   shortTitle: "Creative Owl | Photography, Videography & Web Design",
   description:
-    "Philippine digital media studio for professional photography, cinematic videography, and website design & development. Get a free quote today.",
+    "Philippine creative studio for professional photography, cinematic videography, and website design & development. Get a free quote today.",
   tagline: "We capture. We create. We code.",
   /** Shown on the site and in Google's business details */
   publicEmail: "info@creative-owl.com",

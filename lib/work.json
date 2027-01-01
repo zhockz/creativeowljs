@@ -23,14 +23,14 @@
       }
     },
     {
-      "id": "graduation",
-      "label": "Graduation",
+      "id": "events",
+      "label": "Events",
       "pos": "50% 15%",
       "image": {
         "src": "/work/fb-gradstudio.jpg",
         "width": 1068,
         "height": 1600,
-        "alt": "Graduate in a black gown and green sash, studio portrait"
+        "alt": ""
       }
     },
     {
@@ -96,6 +96,78 @@
             "height": 1600,
             "alt": "Woman seated on a wooden stool in low light"
           }
+        ],
+        [
+          {
+            "src": "/work/portraits/portrait-filipiniana-gown.jpg",
+            "width": 1067,
+            "height": 1600,
+            "alt": "Woman in a red Filipiniana gown with dramatic sleeves"
+          },
+          {
+            "src": "/work/portraits/portrait-floral-crown.jpg",
+            "width": 1067,
+            "height": 1600,
+            "alt": "Woman wearing a large floral headdress and green embellished gown"
+          },
+          {
+            "src": "/work/portraits/portrait-gold-gown.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Woman in a flowing gold and silver gown against a white backdrop"
+          },
+          {
+            "src": "/work/event-christmas-toddler.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Smiling little girl in a Santa hat at a Christmas photoshoot"
+          }
+        ],
+        [
+          {
+            "src": "/work/portraits/portrait-family-portrait.jpg",
+            "width": 1600,
+            "height": 1200,
+            "alt": "Family portrait of parents with their baby and young daughter"
+          },
+          {
+            "src": "/work/portraits/portrait-father-daughter.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Father holding his smiling little daughter"
+          }
+        ],
+        [
+          {
+            "src": "/work/portraits/portrait-black-gold-suit.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Man in an embroidered black and gold jacket"
+          },
+          {
+            "src": "/work/portraits/portrait-tuxedo.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Young man in a black tuxedo and bow tie"
+          },
+          {
+            "src": "/work/portraits/portrait-red-portrait.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Young woman resting her arms on white flowers against a red backdrop"
+          },
+          {
+            "src": "/work/portraits/portrait-grandfather-baby.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Grandfather cradling a newborn baby"
+          },
+          {
+            "src": "/work/event-christmas-shoot.jpg",
+            "width": 1068,
+            "height": 1600,
+            "alt": "Woman in a Santa hat and red jacket at a Christmas photoshoot"
+          }
         ]
       ]
     },
@@ -141,9 +213,9 @@
       ]
     },
     {
-      "id": "graduation",
-      "title": "Graduation",
-      "intro": "You worked hard for this. From polished studio portraits to the moment your name is called, we capture the pride of the big day for you and your family to keep.",
+      "id": "events",
+      "title": "Events",
+      "intro": "Graduations, commencement ceremonies, awards and every milestone in between. We capture the speeches, the honors and the proud smiles, so you can relive the day again and again.",
       "rows": [
         [
           {
@@ -151,6 +223,12 @@
             "width": 1068,
             "height": 1600,
             "alt": "Graduate in a black gown and green sash, studio portrait"
+          },
+          {
+            "src": "/work/event-ceremony.jpg",
+            "width": 960,
+            "height": 540,
+            "alt": "Graduates in caps and green stoles seated at a commencement ceremony"
           },
           {
             "src": "/work/fb-gradspeech.jpg",
@@ -165,6 +243,12 @@
             "width": 1600,
             "height": 1068,
             "alt": "Close view of a gold commencement medal on a red and gold ribbon"
+          },
+          {
+            "src": "/work/event-diploma.jpg",
+            "width": 960,
+            "height": 540,
+            "alt": "Graduate holding her diploma with family and school officials on stage"
           },
           {
             "src": "/work/fb-gradprogram.jpg",

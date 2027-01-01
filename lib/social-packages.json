@@ -1,0 +1,157 @@
+{
+ "tiers": [
+  "Standard",
+  "Professional",
+  "Premium"
+ ],
+ "rows": [
+  {
+   "label": "Monthly price (SAR)",
+   "values": [
+    3000,
+    5000,
+    8000
+   ]
+  },
+  {
+   "label": "Ideal for",
+   "values": [
+    "Restaurants, cafés and retail",
+    "Established businesses and premium brands",
+    "Corporate clients, hotels and luxury brands"
+   ]
+  },
+  {
+   "label": "Edited reels",
+   "values": [
+    8,
+    12,
+    20
+   ]
+  },
+  {
+   "label": "Edited photographs",
+   "values": [
+    25,
+    40,
+    60
+   ]
+  },
+  {
+   "label": "Shooting sessions",
+   "values": [
+    2,
+    4,
+    "4–6"
+   ]
+  },
+  {
+   "label": "Session duration",
+   "values": [
+    "To be agreed",
+    "To be agreed",
+    "To be agreed"
+   ]
+  },
+  {
+   "label": "Color grading",
+   "values": [
+    "Professional",
+    "Professional cinematic",
+    "Advanced cinematic production"
+   ]
+  },
+  {
+   "label": "Creative concepts / planning",
+   "values": [
+    "Concepts and shot planning",
+    "Creative direction and storyboarding",
+    "Creative direction and content planning"
+   ]
+  },
+  {
+   "label": "Lighting and audio",
+   "values": [
+    "—",
+    "Professional lighting and audio",
+    "Not separately specified"
+   ]
+  },
+  {
+   "label": "Motion graphics / subtitles",
+   "values": [
+    "—",
+    "Motion graphics and subtitles",
+    "Advanced motion graphics"
+   ]
+  },
+  {
+   "label": "Revisions per reel",
+   "values": [
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "label": "Priority delivery",
+   "values": [
+    "—",
+    "—",
+    "Included"
+   ]
+  }
+ ],
+ "addons": [
+  {
+   "service": "Additional reel",
+   "charge": "350–800",
+   "basis": "Per reel"
+  },
+  {
+   "service": "Additional edited photo",
+   "charge": "50–100",
+   "basis": "Per photo"
+  },
+  {
+   "service": "Additional shooting hour",
+   "charge": "250–400",
+   "basis": "Per hour"
+  },
+  {
+   "service": "Drone videography",
+   "charge": "800–1,500",
+   "basis": "Subject to permits"
+  },
+  {
+   "service": "Professional voice-over",
+   "charge": "250–600",
+   "basis": "Per service"
+  },
+  {
+   "service": "Model or talent",
+   "charge": "500–1,500+",
+   "basis": "Per booking"
+  },
+  {
+   "service": "Graphic design",
+   "charge": "100–250",
+   "basis": "Per post"
+  },
+  {
+   "service": "Social media management",
+   "charge": "1,500–3,500",
+   "basis": "Per month"
+  },
+  {
+   "service": "Rush delivery",
+   "charge": "+25–50%",
+   "basis": "Surcharge"
+  },
+  {
+   "service": "Raw footage",
+   "charge": "+20–30%",
+   "basis": "Surcharge"
+  }
+ ]
+}

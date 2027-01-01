@@ -1,9 +1,10 @@
-import OwlMark from "./OwlMark";
+import NavOwl from "../NavOwl";
 
 const links = [
   { href: "#photo", label: "Photo" },
   { href: "#video", label: "Video" },
   { href: "#web", label: "Web design" },
+  { href: "/packages", label: "Packages" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -12,7 +13,7 @@ export default function Header() {
     <header className="pf-header">
       <div className="pf-wrap pf-header-row">
         <a className="pf-brand" href="/" aria-label="Creative Owl home">
-          <OwlMark />
+          <NavOwl />
           <span>
             Creative <b>Owl</b>
           </span>

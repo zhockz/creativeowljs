@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Poppins, JetBrains_Mono } from "next/font/google";
 import { SITE } from "@/lib/site";
 import "./globals.css";
+import Preloader from "@/components/Preloader";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   title: SITE.title,
   description: SITE.description,
   keywords: [
-    "Creative Owl", "digital media studio", "photography Philippines", "videography Philippines",
+    "Creative Owl", "creative studio", "photography Philippines", "videography Philippines",
     "wedding photographer", "event videography", "product photography", "web design Philippines",
     "website development", "landing page design", "e-commerce website",
   ],
@@ -65,7 +66,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Scroll-reveal animations only start once JavaScript runs, so content stays visible to crawlers. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <Preloader />
+        {children}
+      </body>
     </html>
   );
 }
