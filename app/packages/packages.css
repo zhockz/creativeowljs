@@ -57,7 +57,7 @@ html:has(.pk) { scroll-padding-top: 84px; }
 .pk .pk-hero { padding: 96px 0 104px; overflow: hidden; }
 .pk .pk-hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 72px 72px; mask-image: radial-gradient(ellipse 70% 70% at 60% 30%, #000, transparent); -webkit-mask-image: radial-gradient(ellipse 70% 70% at 60% 30%, #000, transparent); }
 .pk .pk-hero .pk-wrap { position: relative; }
-.pk .pk-orb { position: absolute; border-radius: 50%; filter: blur(70px); pointer-events: none; }
+.pk .pk-orb { position: absolute; border-radius: 50%; filter: blur(70px); pointer-events: none; will-change: transform; }
 .pk .pk-orb1 { width: 520px; height: 520px; right: -120px; top: -160px; background: rgb(229 32 46 / .32); animation: pk-drift 14s ease-in-out infinite; }
 .pk .pk-orb2 { width: 360px; height: 360px; left: -140px; bottom: -180px; background: rgb(229 32 46 / .16); animation: pk-drift 18s ease-in-out -6s infinite reverse; }
 @keyframes pk-drift { 50% { transform: translate(-60px, 50px) scale(1.12); } }
@@ -72,22 +72,26 @@ html:has(.pk) { scroll-padding-top: 84px; }
 .pk .pk-jump { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 44px; }
 .pk .pk-jumpcard { padding-right: 46px !important; }
 .pk .pk-jumpcard > svg { right: 16px !important; }
-.pk .pk-jumpcard { position: relative; display: grid; gap: 2px; padding: 22px 56px 22px 24px; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); overflow: hidden; transition: transform .4s var(--ease), border-color .3s, box-shadow .4s var(--ease); }
-.pk .pk-jumpcard > svg { position: absolute; right: 22px; top: 50%; translate: 0 -50%; color: var(--red); transition: transform .35s var(--ease); }
+.pk .pk-jumpcard { position: relative; isolation: isolate; display: grid; gap: 2px; padding: 22px 56px 22px 24px; border: 1px solid var(--line); border-radius: var(--r); background: var(--card); transform: translateZ(0); will-change: transform; transition: transform .5s var(--ease), border-color .35s; }
+/* red glow is its own layer that only fades in, so the lift stays smooth */
+.pk .pk-jumpcard::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; box-shadow: 0 24px 46px -24px rgb(229 32 46 / .6); opacity: 0; transition: opacity .5s var(--ease); pointer-events: none; }
+.pk .pk-jumpcard:hover::after { opacity: 1; }
+.pk .pk-jumpcard > svg { position: absolute; right: 22px; top: 50%; translate: 0 -50%; color: var(--red); transition: transform .45s var(--ease); }
 .pk .pk-jump-k { font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--red); }
 .pk .pk-jumpcard strong { font-size: 18px; font-weight: 600; line-height: 1.35; }
 .pk .pk-jump-p { font-size: 14px; color: var(--mut); }
-.pk .pk-jumpcard:hover { transform: translateY(-6px); border-color: rgb(229 32 46 / .6); box-shadow: 0 24px 46px -24px rgb(229 32 46 / .55); }
+.pk .pk-jumpcard:hover { transform: translateY(-6px); border-color: rgb(229 32 46 / .6); }
 .pk .pk-jumpcard:hover > svg { transform: translateX(6px); }
 
 .pk .pk-hero-row { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); align-items: center; gap: 40px; }
 .pk .pk-hero-owl { position: relative; order: 2; justify-self: center; width: min(100%, 340px); aspect-ratio: 1; display: grid; place-items: center; animation: pk-fade 1s var(--ease) .3s both; }
-.pk .pk-hero-owl svg { width: 62%; height: auto; animation: pk-float 5s ease-in-out infinite; filter: drop-shadow(0 30px 40px rgb(229 32 46 / .35)); }
+.pk .pk-hero-owl svg { width: 62%; height: auto; animation: pk-float 5s ease-in-out infinite; will-change: transform; }
+.pk .pk-hero-owl::before { content: ""; position: absolute; inset: 18%; border-radius: 50%; background: radial-gradient(circle, rgb(229 32 46 / .35), transparent 70%); pointer-events: none; }
 @keyframes pk-float { 50% { transform: translateY(-12px) rotate(-2deg); } }
 .pk .pk-ring { position: absolute; inset: 0; border-radius: 50%; border: 1px dashed rgb(229 32 46 / .45); animation: pk-turn 26s linear infinite; }
 .pk .pk-ring2 { inset: 12%; border: 1px solid rgb(255 255 255 / .08); border-top-color: var(--red); animation-duration: 6s; }
 @keyframes pk-turn { to { transform: rotate(360deg); } }
-.pk .pk-chip { position: absolute; padding: 8px 14px; border: 1px solid var(--line); border-radius: 14px; background: rgb(21 21 24 / .88); backdrop-filter: blur(8px); font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: 0 20px 40px -20px #000; animation: pk-float 6s ease-in-out infinite; }
+.pk .pk-chip { position: absolute; padding: 8px 14px; border: 1px solid var(--line); border-radius: 14px; background: rgb(21 21 24 / .96); will-change: transform; font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: 0 20px 40px -20px #000; animation: pk-float 6s ease-in-out infinite; }
 .pk .pk-chip::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: var(--red); box-shadow: 0 0 10px var(--red); }
 .pk .pk-chip1 { left: -10px; top: 18%; }
 .pk .pk-chip2 { right: -14px; bottom: 16%; animation-delay: -3s; }
